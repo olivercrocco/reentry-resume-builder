@@ -1373,7 +1373,7 @@ function entryCard(list, i) {
   var html = '<div class="entry"><div class="entry-head"><strong>' + noun + " " + (i + 1) + (t(e.title) ? ": " + h(e.title) : "") + "</strong>" +
     "<span>" + (i > 0 ? '<button class="small" data-action="moveUp" data-list="' + list + '" data-i="' + i + '">Move up</button> ' : "") +
     '<button class="small danger" data-action="removeEntry" data-list="' + list + '" data-i="' + i + '">Remove</button></span></div>';
-  html += '<label class="check"><input type="checkbox" data-bind-check="' + p + '.inside"' + (e.inside ? " checked" : "") + "> I did this while incarcerated</label>";
+  html += '<label class="check"><input type="checkbox" data-bind-check="' + p + '.inside"' + (e.inside ? " checked" : "") + "> This was inside (shows tips for naming the employer)</label>";
   html += '<label class="field" for="type_' + list + i + '">What kind of work was it?</label>' +
     '<select id="type_' + list + i + '" data-bind="' + p + '.type" data-rerender="1"><option value="">Choose one (this shows suggestions)</option>' +
     Object.keys(JOBS).map(function (k) { return '<option value="' + k + '"' + (e.type === k ? " selected" : "") + ">" + h(JOBS[k].label) + "</option>"; }).join("") +
